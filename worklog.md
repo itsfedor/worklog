@@ -2,6 +2,10 @@
 
 Daily entries of real work — appended automatically by a scheduled job.
 
+## 2026-11-25
+
+- Updated the trial-lesson card on itsfedor.cc; verified the live page and trial-slot API after deployment.
+
 ## 2026-11-18
 
 - Published the public landing page for Edvibe Agent Kit — describe a lesson, confirm the plan, it builds in Edvibe.
