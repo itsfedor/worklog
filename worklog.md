@@ -2,6 +2,10 @@
 
 Daily entries of real work — appended automatically by a scheduled job.
 
+## 2026-11-30
+
+- Published a dashboard calendar update that compresses week-wide empty hours; gaps expand on click, with 38 tests passing.
+
 ## 2026-11-25
 
 - Updated the trial-lesson card on itsfedor.cc; verified the live page and trial-slot API after deployment.
