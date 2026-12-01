@@ -2,6 +2,10 @@
 
 Daily entries of real work — appended automatically by a scheduled job.
 
+## 2026-12-01
+
+- Deployed a referral link for a free trial lesson on itsfedor.cc; lesson packages remain paid.
+
 ## 2026-11-30
 
 - Published a dashboard calendar update that compresses week-wide empty hours; gaps expand on click, with 38 tests passing.
