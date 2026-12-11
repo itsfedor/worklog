@@ -2,6 +2,10 @@
 
 Daily entries of real work — appended automatically by a scheduled job.
 
+## 2026-12-11
+
+- Added a support link to the public book storefront on itsfedor.cc; verified the live page matches the local file.
+
 ## 2026-12-01
 
 - Deployed a referral link for a free trial lesson on itsfedor.cc; lesson packages remain paid.
